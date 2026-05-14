@@ -1,4 +1,8 @@
-﻿using System;
+// File: Applications/C_Sharp/app/Repositories/GolfClubRepo.cs
+// Description: Repository for golf club data access operations
+// Repository: codyjmcb/golf_stuff
+
+using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;

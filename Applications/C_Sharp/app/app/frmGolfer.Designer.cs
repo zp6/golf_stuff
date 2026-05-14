@@ -1,4 +1,8 @@
-﻿
+// File: Applications/C_Sharp/app/app/frmGolfer.Designer.cs
+// Description: Designer-generated code for the Golfer form UI components
+// Repository: codyjmcb/golf_stuff
+
+
 namespace app
 {
     partial class frmGolfer

@@ -1,4 +1,7 @@
 <?php
+// File: Server/src/Controllers/ApiController.php
+// Description: Base API controller with shared response handling
+// Repository: codyjmcb/golf_stuff
 
 	namespace App\Controller;
 

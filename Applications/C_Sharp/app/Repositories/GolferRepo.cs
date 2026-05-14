@@ -1,4 +1,8 @@
-﻿using DataModels;
+// File: Applications/C_Sharp/app/Repositories/GolferRepo.cs
+// Description: Repository for golfer data access operations
+// Repository: codyjmcb/golf_stuff
+
+using DataModels;
 using System;
 using System.Collections.Generic;
 using System.IO;

@@ -1,4 +1,8 @@
-﻿namespace DataModels
+// File: Applications/C_Sharp/app/DataModels/Models.cs
+// Description: Data models for golf-related entities
+// Repository: codyjmcb/golf_stuff
+
+namespace DataModels
 {
     public class Golfer
     {

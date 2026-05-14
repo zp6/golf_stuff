@@ -1,4 +1,8 @@
-﻿using DataModels;
+// File: Applications/C_Sharp/app/app/frmGolfer.cs
+// Description: Main golfer form for the Golf Stuff desktop application
+// Repository: codyjmcb/golf_stuff
+
+using DataModels;
 using Repositories;
 using ServiceBus;
 using System;

@@ -1,4 +1,7 @@
 <?php
+// File: Server/src/Controllers/GolfCourseController.php
+// Description: API controller for golf course CRUD operations
+// Repository: codyjmcb/golf_stuff
 	namespace App\Controller;
 
 	use PDO;

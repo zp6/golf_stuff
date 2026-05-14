@@ -1,4 +1,7 @@
 <?php
+// File: Server/src/Controllers/HoleController.php
+// Description: API controller for hole CRUD operations
+// Repository: codyjmcb/golf_stuff
 	namespace App\Controller;
 
 	use PDO;

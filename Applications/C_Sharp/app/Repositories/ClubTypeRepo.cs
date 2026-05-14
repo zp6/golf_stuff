@@ -1,4 +1,8 @@
-﻿using DataModels;
+// File: Applications/C_Sharp/app/Repositories/ClubTypeRepo.cs
+// Description: Repository for club type data access operations
+// Repository: codyjmcb/golf_stuff
+
+using DataModels;
 using System;
 using System.Collections.Generic;
 using System.IO;

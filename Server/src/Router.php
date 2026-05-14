@@ -1,4 +1,7 @@
 <?php
+// File: Server/src/Router.php
+// Description: URL routing handler for the Golf Stuff API server
+// Repository: codyjmcb/golf_stuff
 
 	class Router
 	{

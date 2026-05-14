@@ -1,4 +1,7 @@
 <?php
+// File: Server/public/index.php
+// Description: Public entry point for the Golf Stuff web server
+// Repository: codyjmcb/golf_stuff
 
 	require_once '../src/Router.php';
 	require_once '../src/Controllers/ApiController.php';

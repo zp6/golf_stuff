@@ -1,3 +1,7 @@
+// File: Applications/C_Sharp/app/app/Program.cs
+// Description: Entry point for the Golf Stuff desktop application
+// Repository: codyjmcb/golf_stuff
+
 using System;
 using System.Collections.Generic;
 using System.Linq;

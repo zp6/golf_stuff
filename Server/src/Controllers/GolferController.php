@@ -1,4 +1,7 @@
 <?php
+// File: Server/src/Controllers/GolferController.php
+// Description: API controller for golfer CRUD operations
+// Repository: codyjmcb/golf_stuff
 
 	namespace App\Controller;
 

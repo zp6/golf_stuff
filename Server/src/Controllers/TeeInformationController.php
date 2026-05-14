@@ -1,4 +1,7 @@
 <?php
+// File: Server/src/Controllers/TeeInformationController.php
+// Description: API controller for tee information CRUD operations
+// Repository: codyjmcb/golf_stuff
 	namespace App\Controller;
 
 	use PDO;

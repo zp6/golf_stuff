@@ -1,4 +1,8 @@
-﻿using Newtonsoft.Json;
+// File: Applications/C_Sharp/app/Repositories/RepositoryPrototype.cs
+// Description: Base repository prototype with shared CRUD operations
+// Repository: codyjmcb/golf_stuff
+
+using Newtonsoft.Json;
 using System;
 using System.Collections.Generic;
 using System.IO;

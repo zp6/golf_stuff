@@ -1,4 +1,8 @@
-﻿using DataModels;
+// File: Applications/C_Sharp/app/ServiceBus/Service.cs
+// Description: Service bus layer for business logic coordination
+// Repository: codyjmcb/golf_stuff
+
+using DataModels;
 using Repositories;
 using System;
 using System.Collections.Generic;

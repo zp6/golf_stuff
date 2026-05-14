@@ -1,4 +1,7 @@
 <?php
+// File: Server/src/Controllers/SimpleControllerPrototype.php
+// Description: Base controller prototype with shared API functionality
+// Repository: codyjmcb/golf_stuff
 	namespace App\Controller;
 
 	use PDO;
